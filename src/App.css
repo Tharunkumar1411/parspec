@@ -2,6 +2,40 @@
   text-align: center;
 }
 
+.grid-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.toggleContainer {
+  padding: 20px;
+  background-color: blue;
+  color: white;
+  cursor: pointer;
+  border: 1px solid darkblue;
+}
+
+.toggleContaineractive {
+  padding: 20px;
+  background-color: grey;
+  color: white;
+  cursor: pointer;
+  border: 1px solid darkgrey;
+}
+
+.help-toogle {
+  grid-column: 1 / -1;
+  padding: 10px;
+  text-align: left;
+}
+
+.help-toogle-item {
+  font-size: 14px;
+  margin: 4px 0;
+}
+
 .App-logo {
   height: 40vmin;
   pointer-events: none;
